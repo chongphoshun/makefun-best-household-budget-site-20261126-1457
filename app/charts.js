@@ -66,7 +66,9 @@ export function lineChart(canvas, labels, values) {
   pts.forEach(([x, y]) => { ctx.beginPath(); ctx.arc(x, y, 3.5, 0, 7); ctx.fill(); });
   ctx.fillStyle = cssVar('--muted'); ctx.font = '11px sans-serif';
   labels.forEach((lab, i) => {
-    if (i % 2 === 1 && i !== labels.length - 1) return; // label tiap 2 bulan agar tidak bertumpuk
+    // Label tiap 3 bulan + label terakhir: jarak antar label yang tampil
+    // minimal 2 langkah (~88px) sehingga 'Okt 26'/'Nov 26' tidak bertumpuk.
+    if (i % 3 !== 0 && i !== labels.length - 1) return;
     ctx.textAlign = i === 0 ? 'left' : i === labels.length - 1 ? 'right' : 'center';
     ctx.fillText(lab, pts[i][0], h - 12);
   });

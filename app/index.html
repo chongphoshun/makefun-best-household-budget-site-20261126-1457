@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0e5c46">
+<title>DompetKeluarga — Anggaran Rumah Tangga Keluarga Wijaya</title>
+<meta name="description" content="Situs anggaran rumah tangga: dashboard, anggaran 50/30/20, ledger transaksi, amplop, tagihan, tujuan tabungan, utang, laporan, dan kalkulator — semua dihitung di browser, tanpa network.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap">
+    <div>
+      <div class="brand">DompetKeluarga <small>Anggaran Rumah Tangga &middot; Keluarga Wijaya, Jakarta Selatan &middot; November 2026</small></div>
+    </div>
+    <button class="theme" id="themeBtn" type="button">🌙 Mode Gelap</button>
+  </div>
+  <nav class="tabs" id="nav" aria-label="Halaman utama"></nav>
+</header>
+<main class="wrap" id="view"></main>
+<noscript><p class="wrap">DompetKeluarga membutuhkan JavaScript: semua perhitungan anggaran, grafik, dan filter berjalan di browser Anda.</p></noscript>
+<footer>
+  <div class="wrap small">
+    DompetKeluarga — contoh keluarga (bukan data resmi). Harga &amp; tarif mengikuti yang berlaku November 2026:
+    PLN, BPJS Kesehatan, PAM Jaya, KAI Commuter. Daftar sumber lengkap di halaman Panduan &amp; Sumber.
+    Semua perhitungan terjadi di browser Anda; tidak ada data yang dikirim ke mana pun.
+    Transaksi yang Anda tambah tersimpan di localStorage peramban ini saja.
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
